@@ -1,7 +1,7 @@
 url: https://app.finflow.io/api/health/queue
-status: up
-code: 200
-responseTime: 385
-lastUpdated: 2026-11-30T04:03:55.830Z
+status: down
+code: 503
+responseTime: 492
+lastUpdated: 2026-11-30T14:33:22.967Z
 startTime: 2026-11-04T12:39:18.633Z
 generator: Upptime <https://github.com/upptime/upptime>
